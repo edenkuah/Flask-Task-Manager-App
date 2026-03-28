@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Based Task Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="title_description">
+        <h1>Web Based Task Manager</h1>
+        <p>Keep track of your tasks and stay organized with our web-based task manager. Add, complete, and delete tasks with ease.</p>
+
+    </div>
+    <div class="task_form">
+        <form method="post" action="{{ url_for('add_task') }}">
+            <label for="new_task">Input a new task:</label>
+            <input 
+            id="new_task"
+            name="New_task"
+            placeholder="Do work"
+            >
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    {% for task in tasks %}
+    <div class="Task_block">
+        {% if task.completed %}
+            <h3 class="completed">{{ task.task }}</h3>
+        {% else %}
+            <h3>{{ task.task }}</h3>
+        {% endif %}
+        <form method="post" action="{{ url_for("mark_complete", task_id=task.id) }}">
+            <button class="complete-button">Complete Task</button>
+        </form>
+        <form method="post" action="{{ url_for("delete_task", task_id=task.id) }}">
+            <button class="delete-button">Delete Task</button>
+        </form>
+    </div>
+    {% endfor %}
+</body>
+</html>

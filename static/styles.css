@@ -1,0 +1,62 @@
+* {
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1e1e2f;
+}
+.title_description {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.task_form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 15px;
+}
+.task_form input {
+    color: gray;
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+.task_form button {
+    padding: 7px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3a5967;
+    color: #fff;
+}
+.task_form button:hover {
+    background-color: #6c6cad54;
+    color: #e0e0eb;
+}
+.Task_block {
+    background-color: #2a2a3a;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px;
+    padding-bottom: 4vh;
+    padding-top: 4vh;
+    width: 50vw;
+    border-radius: 5px;
+}
+.completed {
+    text-decoration: line-through;
+}
+
+.Task_block button {
+    background-color: #3a5967;
+    border-radius: 5px;
+    border: none;
+    padding: 5px 10px;
+}
+.Task_block button:hover {
+    background-color: #6c6cad54;
+    color: #e0e0eb;
+}
